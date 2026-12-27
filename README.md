@@ -30,6 +30,9 @@ LearnExa is an AI-powered personalized learning platform that helps students und
 | Document Processing | PyMuPDF, python-docx |
 | Database | SQLite, SQLAlchemy |
 | Server | Uvicorn |
+<img width="600" height="300" alt="LearnExa System Flow Infographic" src="https://github.com/user-attachments/assets/df555cc1-c236-4599-8a61-6e0798154538" />
+
+
 
 ## How It Works
 
