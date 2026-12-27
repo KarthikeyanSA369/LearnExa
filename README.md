@@ -1,4 +1,4 @@
-<img width="70" height="70" alt="LearnExa Education Logo" src="https://github.com/user-attachments/assets/028b3b7a-0e83-44c5-bf99-87c7a0bbcb30" />
+<img width="100" height="100" alt="LearnExa Education Logo" src="https://github.com/user-attachments/assets/028b3b7a-0e83-44c5-bf99-87c7a0bbcb30" />
 
 # LearnExa – AI-Powered Learning Companion
 
